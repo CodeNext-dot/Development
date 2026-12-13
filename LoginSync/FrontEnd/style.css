@@ -1,0 +1,208 @@
+/* Reset e configuração global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top right, #111d33, #0a101f, #020408);
+    background-image: linear-gradient(rgba(10, 16, 31, 0.82), rgba(2, 4, 8, 0.92)), url('img/pexels-yihan-wang-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #dbeafe;
+    padding: 20px;
+}
+
+/* Container principal (Glassmorphism) */
+#login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 35px;
+    background: rgba(17, 29, 51, 0.58);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(59, 130, 246, 0.28);
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(6, 11, 20, 0.72), inset 0 0 20px rgba(30, 58, 95, 0.35);
+}
+
+/* Cabeçalho com ícone e título */
+#login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#login-header i {
+    font-size: 64px;
+    margin-bottom: 14px;
+    display: inline-block;
+    background: linear-gradient(135deg, #dbeafe, #3b82f6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#login-header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+    color: #f8fafc;
+}
+
+/* Área dos inputs e labels */
+#login-form-input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+/* Posicionamento dos labels dentro dos inputs com ícones FontAwesome */
+#login-form-input label {
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+    color: rgba(226, 232, 240, 0.75);
+    font-size: 0.95rem;
+    text-transform: capitalize;
+    margin-bottom: -32px;
+    padding-left: 6px;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Ícone de carta antes do label de email */
+#login-form-input label[for="email"]::before {
+    content: "\f0e0";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #ffffff85;
+    font-size: 0.95rem;
+}
+
+/* Ícone de cadeado antes do label de senha */
+#login-form-input label[for="password"]::before {
+    content: "\f023";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #ffffff85;
+    font-size: 0.95rem;
+}
+
+/* Faz o label + ícone sumirem quando o input recebe foco ou tem texto */
+#login-form-input label:has(+ input:focus),
+#login-form-input label:has(+ input:valid) {
+    opacity: 0;
+    transform: translateX(8px);
+}
+
+/* Estilização dos campos de entrada */
+#login-form-input .form-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(59, 130, 246, 0.45);
+    padding: 10px 8px;
+    color: #dbeafe;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#login-form-input input#email {
+    margin-bottom: 28px;
+}
+
+#login-form-input .form-input:focus {
+    border-bottom-color: #3b82f6;
+    box-shadow: 0 4px 12px -4px rgba(59, 130, 246, 0.45);
+}
+
+/* Remove fundo branco automático do autocomplete do navegador */
+#login-form-input .form-input:-webkit-autofill,
+#login-form-input .form-input:-webkit-autofill:hover,
+#login-form-input .form-input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff;
+    -webkit-box-shadow: 0 0 0px 1000px rgba(17, 29, 51, 0.92) inset;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Linha de "Lembre-me" e "Esqueceu a senha?" */
+#login-form-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+}
+
+#login-form-box input[type="checkbox"] {
+    accent-color: #3b82f6;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+#login-form-box label[for="checkbox"] {
+    color: #dbeafe;
+    cursor: pointer;
+    margin-right: auto;
+    user-select: none;
+}
+
+#login-form-box a {
+    color: #3b82f6;
+    text-decoration: none;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+#login-form-box a:hover {
+    color: #dbeafe;
+    text-shadow: 0 0 8px rgba(59, 130, 246, 0.55);
+    text-decoration: underline;
+}
+
+/* Botão de Login centralizado com degradê */
+#login-form-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#login-form-submit button {
+    width: 100%;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 50%, #3b82f6 100%);
+    color: #dbeafe;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+#login-form-submit button:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(59, 130, 246, 0.55);
+}
+
+#login-form-submit button:active {
+    transform: translateY(0);
+}
