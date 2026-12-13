@@ -1,0 +1,34 @@
+{
+    "usuarios": [
+        {
+            "id": 1,
+            "email": "joao@email.com",
+            "senha": "123456"
+        },
+        {
+            "id": 2,
+            "email": "maria@email.com",
+            "senha": "abc123"
+        },
+        {
+            "id": 3,
+            "email": "pedro@email.com",
+            "senha": "senha789"
+        },
+        {
+            "id": 4,
+            "email": "ana@email.com",
+            "senha": "ana2026"
+        },
+        {
+            "id": 5,
+            "email": "lucas@email.com",
+            "senha": "lucas456"
+        },
+        {
+            "id": 6,
+            "email": "teste@email.com",
+            "senha": "teste123"
+        }
+    ]
+}
