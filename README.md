@@ -30,12 +30,10 @@ The system also allows users to register new accounts. The project is currently 
 **Preview**
 
 <p align="center">
-  <img src="imagens/LoginSync_Fluxo.png" width="90%" alt="LoginSync authentication workflow">
-  <br><br>
-  <img src="imagens/LoginSync_Interface.png" width="80%" alt="LoginSync login interface">
+  <img src="imagens/LoginSync-img.png" width="80%" alt="LoginSync login interface">
 </p>
 
-[**→ View LoginSync**](LINK_TO_REPOSITORY)
+[**→ View LoginSync**](https://github.com/CodeNext-dot/Development/tree/main/LoginSync)
 
 ---
 
