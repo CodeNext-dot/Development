@@ -22,7 +22,6 @@ The system also allows users to register new accounts. The project is currently 
 - 🔑 User authentication with email and password.
 - 🖥️ Server-side credential validation.
 - 🗄️ Database integration for user information.
-- 📝 New user registration.
 - 🔄 Server responses displayed on the login page.
 
 **Technologies:** JavaScript · Node.js · HTML · CSS · SQLite · Node.js Libraries
